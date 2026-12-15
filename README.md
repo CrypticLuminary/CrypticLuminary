@@ -22,7 +22,6 @@ I'm a Computer Engineering student at Purbanchal University, Nepal. I enjoy expl
 | Project | What it explores |
 | --- | --- |
 | [Nepali contextual ambiguity corpus](https://huggingface.co/datasets/Crypticluminary/nepali-contextual-ambiguity-swar-maya-v1) | A provisional AI-assisted synthetic-speech review dataset for contextual ambiguity research. It is not a human-validated gold benchmark. |
-| [Chomp-Chomp Research Lab](https://github.com/CrypticLuminary/Chomp-Chomp-Research-Lab) | Research notes and evidence standards for multimodal video clipping. |
 | [Misty](https://github.com/CrypticLuminary/Misty) | A pre-alpha project exploring secure shared media storage and asynchronous processing. |
 | [Guest House Management System](https://github.com/CrypticLuminary/Guest-House-Management-System) | A collaborative C++ and SQLite reservation project. |
 
