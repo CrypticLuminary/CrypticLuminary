@@ -24,6 +24,16 @@ for($i=0;$i -lt 240;$i++){
  }
  fill '#496273' 195 69 7 169
  fill '#496273' 89 155 230 7
+ # A small framed constellation adds detail to the room.
+ fill '#0c1425' 714 68 53 72
+ fill '#45586a' 719 73 43 62
+ fill '#162139' 723 77 35 54
+ $constellation=[System.Drawing.Pen]::new([System.Drawing.Color]::FromArgb(130,145,204,190),1)
+ $g.DrawLine($constellation,730,91,745,84);$g.DrawLine($constellation,745,84,752,103);$g.DrawLine($constellation,752,103,733,115);$constellation.Dispose()
+ fill '#c3e8d4' 729 90 3 3
+ fill '#c3e8d4' 744 83 3 3
+ fill '#c3e8d4' 751 102 3 3
+ fill '#c3e8d4' 732 114 3 3
  fill '#26334a' 405 45 286 202
  fill '#415064' 420 58 256 176
  fill '#101926' 430 68 236 156
@@ -54,6 +64,16 @@ for($i=0;$i -lt 240;$i++){
  for($k=0;$k -lt 11;$k++){fill '#738e9a' (442+$k*16) 279 10 3}
  fill '#b2d8cb' 657 274 22 20
  fill '#d8f0d7' 661 269 17 8
+ # A tiny desk plant sways gently in the room.
+ fill '#9e7463' 711 281 20 14
+ fill '#c39474' 708 278 26 5
+ $sway=[int][Math]::Round(2*[Math]::Sin(2*[Math]::PI*$i/40))
+ $stem=[System.Drawing.Pen]::new([System.Drawing.ColorTranslator]::FromHtml('#649785'),2)
+ $g.DrawLine($stem,721,279,(721+$sway),256)
+ $g.DrawLine($stem,721,271,(712+$sway),262)
+ $g.DrawLine($stem,721,268,(730+$sway),257);$stem.Dispose()
+ $leaves=[System.Drawing.SolidBrush]::new([System.Drawing.ColorTranslator]::FromHtml('#75ba98'))
+ $g.FillEllipse($leaves,(705+$sway),256,11,7);$g.FillEllipse($leaves,(725+$sway),251,11,7);$g.FillEllipse($leaves,(716+$sway),248,8,11);$leaves.Dispose()
  # Two soft wisps rise from the cup and fade before the loop repeats.
  for($w=0;$w -lt 2;$w++){
   $phase=(($i+$w*20)%40)/40.0
