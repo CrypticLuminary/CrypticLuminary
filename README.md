@@ -1,50 +1,55 @@
 <div align="center">
 
-![An illustrated night studio among mountains, with the words Prajwal's studio: ideas, experiments, and things built with care.](art/studio.svg)
+![Animated night scene: a light circles a small studio under the stars.](art/studio-motion.gif)
 
-[ENTER THE STUDIO](#the-studio)　 ·　 [EXPLORE THE WORK](#selected-work)　 ·　 [OPEN THE NOTEBOOK](#the-notebook)
+**Choose a path through my work**
+
+[01　LANGUAGE](#01--language--context)　 ·　 [02　SYSTEMS](#02--models--delivery)　 ·　 [03　BUILDING](#03--software--people)
 
 </div>
 
-## The studio
+## 01 / Language & context
 
-Hi, I'm **Prajwal**, a Computer Engineering student from Nepal. This is my little corner for exploring how ideas in AI become software people can actually use.
+**When a sentence can mean more than one thing, what does a machine need to understand it?**
 
-I like the journey from an experiment to a working system: understand the idea, build something small, test it, and learn from what breaks.
-
-## Selected work
-
-### 01 / Language & meaning
-
-**[Nepali contextual ambiguity corpus ↗](https://huggingface.co/datasets/Crypticluminary/nepali-contextual-ambiguity-swar-maya-v1)**
-
-A provisional, AI-assisted synthetic-speech review dataset exploring how context can change the meaning of Nepali utterances. It is not a human-validated gold benchmark.
-
-### 02 / A place for memories
-
-**[Misty ↗](https://github.com/CrypticLuminary/Misty)**
-
-A pre-alpha project exploring private shared media storage and asynchronous processing. Its architecture is a work in progress.
-
-### 03 / Building together
-
-**[Guest House Management System ↗](https://github.com/CrypticLuminary/Guest-House-Management-System)**
-
-A collaborative C++ and SQLite reservation project.
-
-## The notebook
+The [Nepali contextual ambiguity corpus](https://huggingface.co/datasets/Crypticluminary/nepali-contextual-ambiguity-swar-maya-v1) explores that question with 152 utterance groups and synthetic speech. It is AI-assisted and provisional; it is not a human-validated gold benchmark.
 
 <details>
-<summary>Open a page: what interests me</summary>
+<summary>Open the research note</summary>
 
-I’m interested in language technology, practical machine learning, and the engineering around reliable services: Linux, containers, automated tests, delivery, and deployment.
+The same words can point to different meanings depending on context. The dataset is an experiment in reviewing those differences, not proof that a speech model understands them.
+
+[Explore the dataset ↗](https://huggingface.co/datasets/Crypticluminary/nepali-contextual-ambiguity-swar-maya-v1)
 
 </details>
 
-<details>
-<summary>Open a page: how to explore this profile</summary>
+## 02 / Models & delivery
 
-Each project has its own repository or dataset page. Open one to see its scope, current state, and the details behind the work.
+**A model becomes more useful when another program can ask it a question.**
+
+[Intent Service Lab](https://github.com/CrypticLuminary/intent-service-lab) is a small educational classifier served through an HTTP API. It has tests, a container definition, and a GitHub Actions workflow. The model is trained on toy phrases, so it is a demonstration—not a production classifier.
+
+<details>
+<summary>Open the engineering note</summary>
+
+A request arrives at the API → the service checks its input → a simple Naive Bayes model chooses a label. Automated tests and a container smoke check run in GitHub Actions.
+
+[Read the project and try it ↗](https://github.com/CrypticLuminary/intent-service-lab)
+
+</details>
+
+## 03 / Software & people
+
+**Some projects start with a practical problem: how do a group of people organize something together?**
+
+[Misty](https://github.com/CrypticLuminary/Misty) explores private shared media storage and asynchronous processing. It is pre-alpha, and its architecture is still evolving.
+
+The [Guest House Management System](https://github.com/CrypticLuminary/Guest-House-Management-System) is a collaborative C++ and SQLite reservation project.
+
+<details>
+<summary>Open the project note</summary>
+
+Misty is an ongoing system-design and implementation project. The guest-house project is earlier collaborative work. Both are useful ways to explore how software is structured around real users and data.
 
 </details>
 
@@ -52,6 +57,7 @@ Each project has its own repository or dataset page. Open one to see its scope, 
 
 <div align="center">
 
-Made with curiosity in Nepal　·　[Hugging Face ↗](https://huggingface.co/Crypticluminary)
+Prajwal · Computer Engineering · Nepal  
+[More experiments on Hugging Face ↗](https://huggingface.co/Crypticluminary)
 
 </div>
