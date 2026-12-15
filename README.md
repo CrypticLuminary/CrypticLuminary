@@ -8,11 +8,15 @@
 
 </div>
 
-<details>
-<summary>About</summary>
+Computer Engineering student in Nepal exploring AI engineering, machine learning and MLOps through hands-on projects and experiments.
 
-Building practical projects in AI, MLOps, Linux, and CI/CD.
+### Selected work
+
+- [Intent service lab](https://github.com/CrypticLuminary/intent-service-lab) — an AI-assisted educational intent classifier and HTTP service, with tests and a container smoke check in GitHub Actions. Its small dataset and evaluation are illustrative, not production benchmarks.
+- [Hugging Face](https://huggingface.co/Crypticluminary) — datasets and experiments, including work on Nepali speech and contextual ambiguity.
+
+### Interests
+
+Neural networks and Transformers · model evaluation and reproducibility · model serving and MLOps · Nepali speech · multi-agent systems
 
 [Rayquaza sprite source](https://github.com/PokeAPI/sprites) · Pokémon belongs to its respective creators.
-
-</details>
