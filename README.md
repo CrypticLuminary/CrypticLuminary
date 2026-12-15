@@ -2,7 +2,7 @@
 
 # Prajwal Sitaula
 
-![Rayquaza beside a computer displaying Prajwal, AI and systems, Nepal.](art/rayquaza-about.gif)
+![Rayquaza beside a computer displaying Prajwal, AI and systems, Nepal.](art/rayquaza-living-room.gif)
 
 [Projects](https://github.com/CrypticLuminary?tab=repositories)　 ·　 [AI experiments](https://huggingface.co/Crypticluminary)
 
