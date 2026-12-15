@@ -1,0 +1,49 @@
+name: Refresh animated profile
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render daily profile scene
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $headers = @{ Authorization = "Bearer $env:GH_TOKEN"; 'User-Agent' = 'CrypticLuminary-profile'; Accept = 'application/vnd.github+json' }
+          $user = Invoke-RestMethod -Uri 'https://api.github.com/users/CrypticLuminary' -Headers $headers
+          if ($null -eq $user.public_repos -or $null -eq $user.followers) { throw 'GitHub did not return profile counts' }
+          $env:RAY_REPOS = [string]$user.public_repos
+          $env:RAY_FOLLOWERS = [string]$user.followers
+          $env:RAY_FRAME_DIR = Join-Path $env:RUNNER_TEMP 'ray-frames'
+          if (-not (Get-Command ffmpeg -ErrorAction SilentlyContinue)) {
+            choco install ffmpeg -y --no-progress
+            if ($LASTEXITCODE -ne 0) { throw 'ffmpeg installation failed' }
+            $env:PATH += ';C:\\ProgramData\\chocolatey\\bin'
+          }
+          & ./art/render-room.ps1
+          if (-not $?) { throw 'Frame generation failed' }
+          ffmpeg -loglevel error -y -framerate 10 -i "$env:RAY_FRAME_DIR/frame-%03d.png" -stream_loop -1 -i art/rayquaza-sprite.gif -filter_complex '[1:v]scale=300:300:flags=neighbor[ray];[0:v][ray]overlay=25:175:shortest=1,split[x][y];[x]palettegen=stats_mode=diff[p];[y][p]paletteuse=dither=sierra2_4a' -loop 0 art/rayquaza-daily.gif
+          if ($LASTEXITCODE -ne 0) { throw 'GIF rendering failed' }
+      - name: Commit updated image
+        shell: pwsh
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add art/rayquaza-daily.gif
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 1) {
+            git commit -m 'Refresh profile scene'
+            if ($LASTEXITCODE -ne 0) { throw 'Commit failed' }
+            git push
+            if ($LASTEXITCODE -ne 0) { throw 'Push failed' }
+          } elseif ($LASTEXITCODE -ne 0) { throw 'Git diff failed' }

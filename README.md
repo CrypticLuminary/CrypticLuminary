@@ -2,7 +2,7 @@
 
 # Prajwal Sitaula
 
-![Rayquaza beside a computer displaying Prajwal, AI and systems, Nepal.](art/rayquaza-typing.gif)
+<picture><img src="art/rayquaza-daily.gif" alt="Animated Rayquaza scene with a typing introduction and daily GitHub details."></picture>
 
 [Projects](https://github.com/CrypticLuminary?tab=repositories)　 ·　 [AI experiments](https://huggingface.co/Crypticluminary)
 
