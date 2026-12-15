@@ -29,9 +29,9 @@ for($i=0;$i -lt 240;$i++){
  fill '#101926' 430 68 236 156
  $font=[System.Drawing.Font]::new('Consolas',15,[System.Drawing.FontStyle]::Bold)
  $ink=[System.Drawing.SolidBrush]::new([System.Drawing.ColorTranslator]::FromHtml('#b4efd4'))
- $page=[Math]::Floor($i/120)
+ $page=[Math]::Floor($i/80)
  $lines=if($page -eq 0){@("Hi, I'm Prajwal.",'AI and MLOps,','Linux and CI/CD,','model deployment.')}else{@('GitHub activity',("$($env:RAY_REPOS) public repos"),("$($env:RAY_FOLLOWERS) followers"),'Updated daily.')}
- $remaining=[Math]::Max(0,($i % 120)-4)
+ $remaining=if($i -ge 160){1000}else{[Math]::Max(0,(($i % 80)-4)*2)}
  $cursorLine=0; $cursorText=''
  for($line=0;$line -lt $lines.Count;$line++){
   $count=[Math]::Min($lines[$line].Length,$remaining)
