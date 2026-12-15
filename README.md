@@ -2,7 +2,7 @@
 
 # Prajwal Sitaula
 
-<picture><img width="90%" src="art/rayquaza-screen.gif" alt="Animated Rayquaza scene with a typing introduction and daily GitHub details."></picture>
+<picture><img src="art/rayquaza-screen.gif" alt="Animated Rayquaza scene with a typing introduction and daily GitHub details."></picture>
 
 [Projects](https://github.com/CrypticLuminary?tab=repositories)　 ·　 [AI experiments](https://huggingface.co/Crypticluminary)
 
