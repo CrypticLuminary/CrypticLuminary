@@ -2,7 +2,7 @@
 
 # Prajwal
 
-[![Rayquaza animates beside a glowing computer in a coding room. Click to explore the intent service project.](art/rayquaza-coding.gif)](https://github.com/CrypticLuminary/intent-service-lab)
+<a href="https://github.com/CrypticLuminary/intent-service-lab"><img src="art/room-part-1.gif" width="800" alt="Intent Service project" /></a><br><a href="https://github.com/CrypticLuminary/Misty"><img src="art/room-part-2.gif" width="800" alt="Misty project" /></a><br><a href="https://github.com/CrypticLuminary/Guest-House-Management-System"><img src="art/room-part-3.gif" width="800" alt="Guest House project and animated Rayquaza" /></a>
 
 [Projects](https://github.com/CrypticLuminary?tab=repositories)　 ·　 [AI experiments](https://huggingface.co/Crypticluminary)
 
