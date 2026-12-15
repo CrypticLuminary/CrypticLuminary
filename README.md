@@ -1,36 +1,57 @@
 <div align="center">
 
-# Hi, I'm Prajwal 👋
+![An illustrated night studio among mountains, with the words Prajwal's studio: ideas, experiments, and things built with care.](art/studio.svg)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=1000&color=70D6C5&center=true&vCenter=true&width=650&lines=Computer+Engineering+student+in+Nepal;Exploring+AI+and+language+technology;Learning+to+build+reliable+systems" alt="Computer engineering, AI and reliable systems" />
-
-**Curious about how intelligent ideas become useful, dependable software.**
-
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-My%20work-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Crypticluminary)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-24292F?style=for-the-badge&logo=github)](https://github.com/CrypticLuminary)
+[ENTER THE STUDIO](#the-studio)　 ·　 [EXPLORE THE WORK](#selected-work)　 ·　 [OPEN THE NOTEBOOK](#the-notebook)
 
 </div>
 
-## 🌱 About me
+## The studio
 
-I'm a Computer Engineering student at Purbanchal University, Nepal. I enjoy exploring applied AI, low-resource language technology and the engineering that helps software run reliably.
+Hi, I'm **Prajwal**, a Computer Engineering student from Nepal. This is my little corner for exploring how ideas in AI become software people can actually use.
 
-**Currently learning:** Linux · Docker · CI/CD · model deployment · MLOps
+I like the journey from an experiment to a working system: understand the idea, build something small, test it, and learn from what breaks.
 
-## 🚀 Selected work
+## Selected work
 
-| Project | What it explores |
-| --- | --- |
-| [Nepali contextual ambiguity corpus](https://huggingface.co/datasets/Crypticluminary/nepali-contextual-ambiguity-swar-maya-v1) | A provisional AI-assisted synthetic-speech review dataset for contextual ambiguity research. It is not a human-validated gold benchmark. |
-| [Misty](https://github.com/CrypticLuminary/Misty) | A pre-alpha project exploring secure shared media storage and asynchronous processing. |
-| [Guest House Management System](https://github.com/CrypticLuminary/Guest-House-Management-System) | A collaborative C++ and SQLite reservation project. |
+### 01 / Language & meaning
 
-## 🧭 What I'm exploring next
+**[Nepali contextual ambiguity corpus ↗](https://huggingface.co/datasets/Crypticluminary/nepali-contextual-ambiguity-swar-maya-v1)**
 
-Building small, understandable projects that connect **models, testing, containers, automation and deployment**—and learning to explain each part clearly.
+A provisional, AI-assisted synthetic-speech review dataset exploring how context can change the meaning of Nepali utterances. It is not a human-validated gold benchmark.
+
+### 02 / A place for memories
+
+**[Misty ↗](https://github.com/CrypticLuminary/Misty)**
+
+A pre-alpha project exploring private shared media storage and asynchronous processing. Its architecture is a work in progress.
+
+### 03 / Building together
+
+**[Guest House Management System ↗](https://github.com/CrypticLuminary/Guest-House-Management-System)**
+
+A collaborative C++ and SQLite reservation project.
+
+## The notebook
+
+<details>
+<summary>Open a page: what interests me</summary>
+
+I’m interested in language technology, practical machine learning, and the engineering around reliable services: Linux, containers, automated tests, delivery, and deployment.
+
+</details>
+
+<details>
+<summary>Open a page: how to explore this profile</summary>
+
+Each project has its own repository or dataset page. Open one to see its scope, current state, and the details behind the work.
+
+</details>
+
+---
 
 <div align="center">
 
-✨ Learning in public, one project at a time ✨
+Made with curiosity in Nepal　·　[Hugging Face ↗](https://huggingface.co/Crypticluminary)
 
 </div>
