@@ -4,7 +4,7 @@
 
 [![Rayquaza animates beside a glowing computer in a coding room. Click to explore the intent service project.](art/rayquaza-coding.gif)](https://github.com/CrypticLuminary/intent-service-lab)
 
-[Projects](https://github.com/CrypticLuminary?tab=repositories)　 ·　 [AI experiments](https://huggingface.co/Crypticluminary)　 ·　 [About](#about)
+[Projects](https://github.com/CrypticLuminary?tab=repositories)　 ·　 [AI experiments](https://huggingface.co/Crypticluminary)
 
 </div>
 
